@@ -6,10 +6,12 @@ It's written in PHP but one uses it on the command line. Many HTML files, aka re
 
 Here is an example of the output:
 
+* [Release 0.7.0](http://pgsnap.projects.postgresql.org/pagila2_snap_20111029/)
 * [Release 0.6.0](http://pgsnap.projects.postgresql.org/fluxbb_snap_20100513/)
 
 ## Download
 
+* [pgsnap-0.7.0](http://pgfoundry.org/frs/download.php/3163/pgsnap-0.7.0.tar.gz)
 * [pgsnap-0.6.0](http://pgfoundry.org/frs/download.php/2686/pgsnap-0.6.0.tar.gz)
 
 ## Install
