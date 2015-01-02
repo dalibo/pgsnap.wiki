@@ -6,11 +6,14 @@ It's written in PHP but one uses it on the command line. Many HTML files, aka re
 
 Here is an example of the output:
 
+* [Release 0.8.0](http://pgsnap.projects.postgresql.org/pgbench_snap_20120930/)
 * [Release 0.7.0](http://pgsnap.projects.postgresql.org/pagila2_snap_20111029/)
 * [Release 0.6.0](http://pgsnap.projects.postgresql.org/fluxbb_snap_20100513/)
 
 ## Download
 
+* [pgsnap-0.9.0](https://github.com/dalibo/pgsnap/archive/REL_0_9_0.tar.gz)
+* [pgsnap-0.8.0](https://github.com/dalibo/pgsnap/archive/REL_0_8_0.tar.gz)
 * [pgsnap-0.7.0](http://pgfoundry.org/frs/download.php/3163/pgsnap-0.7.0.tar.gz)
 * [pgsnap-0.6.0](http://pgfoundry.org/frs/download.php/2686/pgsnap-0.6.0.tar.gz)
 
@@ -21,10 +24,6 @@ To install pgsnap, you can untar the pgsnap tarball anywhere you want.
 You'll need the CLI release of PHP. For example, on Debian/Ubuntu, you should have:
 
     apt-get install php5-pgsql php5-cli
-
-### Flash graphics with Open Flash Chart
-
-You can have flash graphics for databases' size, tablespaces's size and tables's size. To activate the graphs, you need to download Open Flash Chart PHP library from its website. Then, you have to extract four files: `open_flash_chart_object.php`, `open-flash-chart.php`, `open-flash-chart.swf`, and `swfobject.js`. pgsnap needs to find these files in the external directory.
 
 ## Usage
 
