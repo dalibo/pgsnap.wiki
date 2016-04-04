@@ -12,6 +12,7 @@ Here is an example of the output:
 
 ## Download
 
+* [pgsnap-0.10.0](https://github.com/dalibo/pgsnap/archive/REL_0_10_0.tar.gz)
 * [pgsnap-0.9.0](https://github.com/dalibo/pgsnap/archive/REL_0_9_0.tar.gz)
 * [pgsnap-0.8.0](https://github.com/dalibo/pgsnap/archive/REL_0_8_0.tar.gz)
 * [pgsnap-0.7.0](http://pgfoundry.org/frs/download.php/3163/pgsnap-0.7.0.tar.gz)
